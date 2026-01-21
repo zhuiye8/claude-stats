@@ -49,33 +49,42 @@ Claude Stats 是一个专为 Claude Code 用户设计的使用统计分析工具
 
 ### 安装
 
-1. **从源码构建**（推荐）
+**方式一：Go install（推荐）**
+```bash
+go install github.com/zhuiye8/claude-stats@latest
+```
+
+**方式二：从源码构建**
 ```bash
 git clone https://github.com/zhuiye8/claude-stats.git
 cd claude-stats
 go build -o claude-stats main.go
 ```
 
-2. **基本使用**（ccusage兼容命令）
+**方式三：下载预编译二进制**
+访问 [Releases](https://github.com/zhuiye8/claude-stats/releases) 页面下载对应平台的二进制文件。
+
+### 基本使用
+
 ```bash
 # 每日使用报告
-./claude-stats daily
-./claude-stats daily --breakdown
+claude-stats daily
+claude-stats daily --breakdown
 
 # 月度使用报告
-./claude-stats monthly
-./claude-stats monthly --breakdown
+claude-stats monthly
+claude-stats monthly --breakdown
 
 # 会话分析
-./claude-stats session
-./claude-stats session --breakdown
+claude-stats session
+claude-stats session --breakdown
 
 # 5小时计费窗口分析
-./claude-stats blocks
-./claude-stats blocks --live
+claude-stats blocks
+claude-stats blocks --live
 
 # 通用分析（向后兼容）
-./claude-stats analyze --details
+claude-stats analyze --details
 ```
 
 ### 系统要求
