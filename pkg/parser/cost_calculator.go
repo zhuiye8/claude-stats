@@ -1,6 +1,8 @@
 package parser
 
 import (
+	"strings"
+
 	"github.com/zhuiye8/claude-stats/pkg/models"
 )
 
